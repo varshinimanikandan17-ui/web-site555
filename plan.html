@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Study Planner</title>
+<link rel="stylesheet" href="plan.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1> Study Planner</h1>
+</header>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#planner">Planner</a></li>
+<li><a href="#subjects">Subjects</a></li>
+<li><a href="#schedule">Schedule</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="home">
+<div class="home-card">
+<h2>Welcome to Study Planner</h2>
+<p>Organize your studies efficiently and achieve your goals.</p>
+</div>
+</section>
+
+<!-- Planner Form -->
+<section id="planner" class="planner">
+<div class="planner-card">
+<h2>Study Planner Form</h2>
+
+<form>
+
+<div class="form-group">
+<label>Subject Name</label>
+<input type="text" placeholder="Enter subject" required>
+</div>
+
+<div class="form-group">
+<label>Date</label>
+<input type="date" required>
+</div>
+
+<div class="form-group">
+<label>Study Time</label>
+<input type="time" required>
+</div>
+
+<div class="form-group">
+<label>Priority</label>
+<select required>
+<option value="">Select Priority</option>
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Notes</label>
+<textarea rows="4" placeholder="Enter notes"></textarea>
+</div>
+
+<button type="submit">Add Plan</button>
+<button type="reset">Reset</button>
+
+</form>
+</div>
+</section>
+
+<!-- Weekly Planner -->
+<section id="schedule" class="weekly">
+<h2>Weekly Planner</h2>
+
+<form>
+
+<table border="1">
+
+<tr>
+<th>Day</th>
+<th>Subject</th>
+<th>Time</th>
+</tr>
+
+<tr>
+<td>Monday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Tuesday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Wednesday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Thursday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Friday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Saturday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+<tr>
+<td>Sunday</td>
+<td><input type="text"></td>
+<td><input type="time"></td>
+</tr>
+
+</table>
+
+<br>
+<input type="reset" value="Reset Weekly Planner">
+
+</form>
+</section>
+
+<!-- Subjects -->
+<section id="subjects" class="subjects">
+<h2>Subjects</h2>
+
+<form>
+
+<div class="subject-container">
+<div class="subject-card">
+<input type="text" placeholder="Enter subject">
+</div>
+<div class="subject-card">
+<input type="text" placeholder="Enter subject">
+</div>
+<div class="subject-card">
+<input type="text" placeholder="Enter subject">
+</div>
+<div class="subject-card">
+<input type="text" placeholder="Enter subject">
+</div>
+</div>
+
+<br>
+<button type="reset">Reset Subjects</button>
+
+</form>
+</section>
+
+<!-- Goals -->
+<section class="goals">
+<h2>Goals</h2>
+
+<form>
+<div class="goal-card">
+<textarea placeholder="Write your study goals here"></textarea>
+</div>
+<br>
+<button type="reset">Reset Goals</button>
+</form>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+<h2>Contact</h2>
+
+<form>
+<div class="contact-card">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Message" required></textarea>
+
+<button type="submit">Send</button>
+<button type="reset">Reset</button>
+</div>
+</form>
+
+</section>
+
+</body>
+</html>
